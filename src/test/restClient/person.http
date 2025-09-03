@@ -1,0 +1,11 @@
+### Create
+Post http://localhost:8080/api/person
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com"
+}
+
+###OBTER UMA PESSOA
+GET http://localhost:8080/api/person
